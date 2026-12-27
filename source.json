@@ -1,30 +1,30 @@
 {
-  "name": "lara",
-  "subtitle": "lara-f2 — ANE F2 plane-ID kernel R/W toolbox for iPhone17,5 / iOS 27.0 RC 24A435.",
+  "name": "ST Reset",
+  "subtitle": "ST Reset \u2014 Screen Time data reset for iPhone 11 (iPhone12,1) / iOS 27.0.1 24A446.",
   "description": "",
   "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
   "headerURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/icon.png",
-  "website": "https://github.com/rooootdev/lara",
+  "website": "https://github.com/g4nbi/screentime-reset",
   "tintColor": "#4185A9",
   "featuredApps": [
-    "com.roooot.lara"
+    "com.g4nbi.screentimereset"
   ],
   "apps": [
     {
-      "name": "lara",
-      "bundleIdentifier": "com.roooot.lara",
-      "developerName": "rooootdev & lara team",
-      "subtitle": "This is the regular release build for lara.",
-      "localizedDescription": "lara-f2 is an ANE F2 plane-ID kernel R/W research toolbox for iPhone 16e (iPhone17,5) on iOS 27.0 RC 24A435.\nFor more information, see https://github.com/Ping-2o/lara-f2.",
+      "name": "ST Reset",
+      "bundleIdentifier": "com.g4nbi.screentimereset",
+      "developerName": "g4nbi",
+      "subtitle": "Wipe Screen Time data on iPhone 11 / iOS 27.0.1 24A446.",
+      "localizedDescription": "ST Reset wipes the Screen Time store (RMAdminStore-Local/Cloud.sqlite) on iPhone 11 (iPhone12,1) / iOS 27.0.1 24A446 so Screen Time rebuilds fresh after a reboot. Fork of g4nbi/lara-f2 with the ANE F2 kernel R/W exploit and H12 compiler-clone transport. Destructive: all Screen Time history and settings are deleted.\n\nFor more information, see https://github.com/g4nbi/screentime-reset.",
       "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
       "tintColor": "#5CA399",
       "versions": [
         {
-          "version": "0.1",
-          "date": "2026-05-1",
-          "size": 3450675,
-          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.1/lara_v0.1.ipa",
-          "localizedDescription": "",
+          "version": "1.0",
+          "date": "2026-12-27",
+          "size": 7550981,
+          "downloadURL": "https://github.com/g4nbi/screentime-reset/releases/download/nightly/screentime-reset.ipa",
+          "localizedDescription": "First build: ST Reset tab, streset_run(), iPhone 11 / 24A446 H12 transport.",
           "minOSVersion": "16.0"
         }
       ],
