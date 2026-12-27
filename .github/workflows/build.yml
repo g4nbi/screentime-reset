@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: macos-26-intel  # x64 image, same Xcode 26 SDKs; arm64 macOS runners hit capacity queue
 
     steps:
       - name: checkout
