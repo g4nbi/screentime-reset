@@ -28,7 +28,16 @@ jobs:
         run: xcodebuild -version
 
       - name: install ldid
-        run: brew install ldid
+        run: |
+          if command -v ldid >/dev/null 2>&1; then exit 0; fi
+          case "$(uname -m)" in
+            arm64) asset=ldid_macosx_arm64 ;;
+            *)     asset=ldid_macosx_x86_64 ;;
+          esac
+          curl -fsSL --retry 3 -o /usr/local/bin/ldid \
+            "https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus8/$asset"
+          chmod +x /usr/local/bin/ldid
+          ls -l /usr/local/bin/ldid
 
       - name: build
         run: |
